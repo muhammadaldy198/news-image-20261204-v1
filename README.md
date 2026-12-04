@@ -1,8 +1,8 @@
 # Friday 4 December 2026 — The World in One Day
 
-![Bounty](https://make.fun/badge/news-image-20261204.svg)
-![Rank](https://make.fun/badge/news-image-20261204/muhammadaldy198/news-image-20261204-v1/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261204/muhammadaldy198/news-image-20261204-v1/reward.svg)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/muhammadaldy198/news-image-20261204-v1/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/muhammadaldy198/news-image-20261204-v1/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 A 1024x1024 broadsheet summing up Friday 4 December 2026 in one image:
 40 dated stories across 6 continents, 13 drawn scenes, a numbers strip,
